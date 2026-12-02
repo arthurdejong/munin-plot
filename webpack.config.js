@@ -88,6 +88,16 @@ module.exports = (env, options) => {
           }
         }
       ]
-    }
+    },
+    performance: {
+      maxEntrypointSize: 4096000,
+      maxAssetSize: 4096000,
+    },
+    ignoreWarnings: [
+      {
+        module: /bootstrap/,
+      }
+    ],
+
   }
 }
